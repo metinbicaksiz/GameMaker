@@ -1,0 +1,62 @@
+# ---------------------------------------------
+# OS / editor junk
+# ---------------------------------------------
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ---------------------------------------------
+# Personal / private files (not part of the games)
+# ---------------------------------------------
+# Phone screenshots of course handouts (personal device info, course material)
+images/
+
+# Third-party asset packs (licensed, do not redistribute)
+*.zip
+*.rar
+*.7z
+
+# ---------------------------------------------
+# Secrets, credentials and signing keys
+# ---------------------------------------------
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.keystore
+*.jks
+credentials*.json
+secrets*.json
+
+# ---------------------------------------------
+# GameMaker build output, caches and local settings
+# ---------------------------------------------
+**/build/
+**/output/
+**/tmp/
+*.yyz
+*.exe
+*.dmg
+*.pkg
+*.apk
+*.aab
+*.ipa
+*.old
+*.bak
+*.log
+
+# ---------------------------------------------
+# Tutorial videos and subtitles (kept locally, too large for git)
+# ---------------------------------------------
+*.mp4
+*.mov
+*.m4v
+*.srt
